@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#3b1608"><meta name="description" content="Find Bombay Hut's phone number, location and social links."><title>Contact | Bombay Hut</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="contact"><header></header><main><h2>Come say hello!</h2><div class="card" id="info"></div><div class="btns" id="actions"></div></main><footer></footer>
+<script src="data.js"></script><script src="common.js"></script><script>
+$("info").innerHTML = `<p><b>Phone:</b> ${safe(SHOP.phone)}</p><p><b>Address:</b> ${safe(SHOP.address)}<br>${safe(SHOP.landmark)}</p><p><b>Hours:</b> ${safe(SHOP.hours || "Coming soon")}</p>`;
+$("actions").innerHTML = btn(tel,"Call us") + btn(wa,"WhatsApp") + btn(SHOP.mapLink,"Directions",true) + btn(SHOP.reviewLink,"Rate us on Google",true) + (SHOP.instagram?btn(SHOP.instagram,"Instagram",true):"") + (SHOP.youtube?btn(SHOP.youtube,"YouTube",true):"");
+</script></body></html>
