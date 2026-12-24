@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#3b1608"><meta name="description" content="Explore Bombay Hut's street-food menu and prices."><title>Menu | Bombay Hut</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="menu"><header></header><main><h2>Our Menu</h2><p class="muted">Fresh, tasty and pocket-friendly. Tap any dish to know more.</p><div id="list"></div><div id="combos"></div></main><footer></footer>
+<script src="data.js"></script><script src="common.js"></script><script>
+$("list").innerHTML = MENU.map(card).join("");
+if (COMBOS.length) $("combos").innerHTML = "<h2>Combos</h2>" + COMBOS.map(([n,p]) => `<div class="item"><b>${safe(n)}</b><span class="price">₹${safe(p)}</span></div>`).join("");
+</script></body></html>
