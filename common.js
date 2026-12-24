@@ -11,4 +11,4 @@ const socials = [];
 if (SHOP.youtube) socials.push(`<a href="${safe(SHOP.youtube)}" target="_blank" rel="noopener noreferrer">YouTube</a>`);
 if (SHOP.instagram) socials.push(`<a href="${safe(SHOP.instagram)}" target="_blank" rel="noopener noreferrer">Instagram</a>`);
 document.querySelector("footer").innerHTML = `${socials.join(" · ")}<br>${safe(SHOP.name)}${SHOP.fssai ? " · FSSAI " + safe(SHOP.fssai) : ""}`;
-const card = ([name,price,unit,picture]) => `<details class="dish"><summary class="item">${picture ? `<img src="img/${safe(picture)}.jpg" alt="${safe(name)}">` : '<span class="ph" aria-hidden="true">☕</span>'}<b>${safe(name)}<em>Tap for details</em></b><span class="price">₹${safe(price)}<small>${safe(unit)}</small></span></summary><p>${safe(ABOUT[name] || "")}</p></details>`;
+const card = ([name,price,unit,picture]) => `<details class="dish"><summary class="item">${picture ? `<img src="img/${safe(picture)}" alt="${safe(name)}">` : '<span class="ph" aria-hidden="true">☕</span>'}<b>${safe(name)}<em>Tap for details</em></b><span class="price">₹${safe(price)}<small>${safe(unit)}</small></span></summary><p>${safe(ABOUT[name] || "")}</p></details>`;
