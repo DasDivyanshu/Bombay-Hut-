@@ -17,13 +17,13 @@ const SHOP = {
   fssai: ""
 };
 const MENU = [
-  ["Vada Pav", 15, "plate", "vadapav", true],
-  ["Manchurian", 20, "plate", "manchurian", true],
-  ["Kurkure Momos", 50, "plate", "momos", true],
-  ["Chinese Bhel", 20, "plate", "bhel", false],
-  ["Samosa", 10, "plate", "samosa", false],
-  ["Bread Pakora", 10, "plate", "pakora", false],
-  ["Samosa Pav", 15, "plate", "samosapav", false],
+  ["Vada Pav", 15, "plate", "vadapav.svg", true],
+  ["Manchurian", 20, "plate", "manchurian.svg", true],
+  ["Kurkure Momos", 50, "plate", "momos.svg", true],
+  ["Chinese Bhel", 20, "plate", "bhel.svg", false],
+  ["Samosa", 10, "plate", "samosa.svg", false],
+  ["Bread Pakora", 10, "plate", "pakora.svg", false],
+  ["Samosa Pav", 15, "plate", "samosapav.svg", false],
   ["Cutting Chai", 10, "cup", "", false]
 ];
 const COMBOS = [];
