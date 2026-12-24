@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3b1608"><meta name="description" content="Visit Bombay Hut in Hari Chhapra for tasty, pocket-friendly Mumbai-style street food. Explore the menu and order on WhatsApp.">
+<title>Bombay Hut | Mumbai-style Street Food in Hari Chhapra</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="index"><header></header><main>
+<img class="hero" src="img/momos-banner.jpg" alt="Bombay Hut Kurkure Momos" fetchpriority="high">
+<div class="btns" id="actions"></div>
+<p class="lead"><b>Spicy, tasty, desi treats!</b><br>A little bit of Mumbai, right here in Hari Chhapra. Come hungry, grab a plate, and finish with a cutting chai.</p>
+<div id="best"></div><h2>Try our Chinese Bhel</h2><img src="img/bhel-banner.jpg" alt="Fresh Chinese Bhel">
+<div class="card" style="margin-top:14px" id="visit"></div>
+</main><footer></footer><script src="data.js"></script><script src="common.js"></script>
+<script>
+$("actions").innerHTML = btn(wa,"Order on WhatsApp") + btn(SHOP.mapLink,"Get Directions",true) + btn(SHOP.reviewLink,"Rate us on Google",true);
+const top3 = MENU.filter(m => m[4]);
+if (top3.length) $("best").innerHTML = "<h2>Our best picks</h2>" + top3.map(card).join("");
+$("visit").innerHTML = `<b>Visit us</b><br>${safe(SHOP.address)}<br>${safe(SHOP.landmark)}<br>Hours: ${safe(SHOP.hours || "Coming soon")}`;
+</script></body></html>
