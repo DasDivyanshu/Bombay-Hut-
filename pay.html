@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#3b1608"><meta name="description" content="Payment information for Bombay Hut customers."><title>Pay | Bombay Hut</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="pay"><header></header><main><h2>Pay by UPI</h2><div class="card" id="upi"></div><p class="muted">Always verify the receiver's name and amount in your UPI app before confirming a payment.</p></main><footer></footer>
+<script src="data.js"></script><script src="common.js"></script><script>
+if (!SHOP.upiId && !SHOP.upiQr) $("upi").textContent = "UPI details coming soon. Please pay at the cart.";
+else {
+  $("upi").innerHTML = (SHOP.upiQr ? `<img src="${safe(SHOP.upiQr)}" alt="Bombay Hut UPI QR code">` : "") + (SHOP.upiId ? `<p>UPI ID: <b id="upi-id">${safe(SHOP.upiId)}</b></p><button class="btn" id="copy" type="button">Copy UPI ID</button>` : "") + "<p>Check the receiver name before you pay.</p>";
+  if (SHOP.upiId) $("copy").onclick = () => navigator.clipboard?.writeText(SHOP.upiId).then(() => $("copy").textContent = "Copied", () => $("copy").textContent = "Copy not available — select the UPI ID");
+}
+</script></body></html>
